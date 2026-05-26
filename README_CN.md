@@ -1,20 +1,18 @@
 <p align="center">
-  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-README-111111?style=flat-square"></a>
-  <a href="README_CN.md"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E8%AF%BB%E6%88%91-2F7D68?style=flat-square"></a>
-</p>
-
-<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/brand-white.png">
-    <source media="(prefers-color-scheme: light)" srcset="images/brand-black.png">
+    <source media="(prefers-color-scheme: light)" srcset="images/brand-white.png">
+    <source media="(prefers-color-scheme: dark)" srcset="images/brand-black.png">
     <img alt="VibeWorking" src="images/brand-black.png" width="720">
   </picture>
 </p>
 
 <p align="center">
   <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-111111?style=flat-square&logo=apple&logoColor=white">
-  <img alt="DMG Download" src="https://img.shields.io/badge/Download-DMG-2F7D68?style=flat-square">
-  <img alt="Local First" src="https://img.shields.io/badge/Local--first-Privacy-8A6F3D?style=flat-square">
+  <a href="https://github.com/develiang/Vibe-Working/releases"><img alt="Release" src="https://img.shields.io/github/v/release/develiang/Vibe-Working?style=flat-square&color=2F7D68"></a>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · <a href="README_CN.md">中文</a>
 </p>
 
 <p align="center">
