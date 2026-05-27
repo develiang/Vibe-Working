@@ -23,6 +23,9 @@
 - 修复了在“最小化到状态栏”设置下，点击关闭按钮仍关闭的问题
 ]]></description>
             <enclosure url="https://develiang.github.io/Vibe-Working/VibeWorking-0.1.4-macOS.app.zip" length="4169087" type="application/octet-stream" sparkle:edSignature="ioOEgtoNNQmaGIMzr+h+bteUk2gEw4fYclUhcIyEUknQjOD2xqdj2dqPbc0oQBR/drVfsDvT4pJ33yH8ld9tCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://develiang.github.io/Vibe-Working/VibeWorking94ceda4-0.1.5.delta" sparkle:deltaFrom="0.1.5" length="131042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="t9OBedA23eEu0S0eM7RUT81DeAApHJ8yIGIRbVLmM4GW0P8f4T44s+ncFn0f/yxrXTaSP08oJ8rE/F6Phd6YAQ=="/>
+            </sparkle:deltas>
         </item>
     </channel>
 </rss>
